@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm **Origami Shido**(折り紙　紫藤). Currently studying in Wuhan University, EIE(Electronic Information Engineering) major. Pending to be the graduate student at Wuhan University, Information and Communication Engineering, acoustic field.
+I'm **Origami Shido**(折り紙　紫藤). Graduate student in Wuhan University (Information and Communication Engineering, Acoustic Signal Processing). Bachelor's degree in engineering, EIE(Electronic Information Engineering) major.
 
 #### About my name
 
@@ -8,13 +8,12 @@ OrigamiShido is originated from Japanese light novel *Date a Live*'s two charact
 
 #### Currently learning
 
-- C, C++ and Python
-- Mathematica and Matlab
-- wikitext
+- Python
+- Matlab
 - markdown and latex
-- Verilog
 - Machine Learning
 - Deep Learning
+- AI Vibe Coding
 
 #### Why GitHub？
 
@@ -22,7 +21,7 @@ Hope to use GitHub to manage my code and learn more interesting things. Actually
 
 #### Hobbies
 
-Games, VOCALOID, etc. I'm fond of any interesting thing.
+Cosplay, Games (Indie games mostly), Board Games, DND, VOCALOID, Illustrations, etc. I'm fond of any interesting thing.
 
 #### Current status
 
